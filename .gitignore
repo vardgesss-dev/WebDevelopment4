@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+task_manager.db
+.pytest_cache/
+pytest-cache-files-*/
+tests/test_task_manager.db
